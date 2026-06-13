@@ -1,0 +1,572 @@
+{
+  "breakfast": [
+    {
+      "name": "Masala Oats Bowl",
+      "cookingTime": 15,
+      "calories": 320,
+      "estimatedCost": 45,
+      "budgetTier": "low",
+      "dietaryTags": ["vegetarian", "vegan", "high-fiber"],
+      "ingredients": [
+        {
+          "name": "oats",
+          "quantity": "1 cup",
+          "category": "Grains",
+          "cost": 12
+        },
+        {
+          "name": "onion",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "tomato",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 5
+        },
+        {
+          "name": "carrot",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "spices mix",
+          "quantity": "1 tsp",
+          "category": "Spices & Condiments",
+          "cost": 5
+        }
+      ]
+    },
+    {
+      "name": "Paneer Toast Sandwich",
+      "cookingTime": 15,
+      "calories": 410,
+      "estimatedCost": 60,
+      "budgetTier": "medium",
+      "dietaryTags": ["vegetarian", "high-protein"],
+      "ingredients": [
+        {
+          "name": "bread",
+          "quantity": "2 slices",
+          "category": "Grains",
+          "cost": 10
+        },
+        {
+          "name": "paneer",
+          "quantity": "80g",
+          "category": "Proteins",
+          "cost": 28
+        },
+        {
+          "name": "tomato",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 5
+        },
+        {
+          "name": "butter",
+          "quantity": "1 tsp",
+          "category": "Dairy",
+          "cost": 4
+        },
+        {
+          "name": "lettuce",
+          "quantity": "2 leaves",
+          "category": "Vegetables",
+          "cost": 5
+        }
+      ]
+    },
+    {
+      "name": "Veg Poha",
+      "cookingTime": 20,
+      "calories": 290,
+      "estimatedCost": 35,
+      "budgetTier": "low",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "ingredients": [
+        {
+          "name": "poha",
+          "quantity": "1.5 cups",
+          "category": "Grains",
+          "cost": 10
+        },
+        {
+          "name": "peanuts",
+          "quantity": "2 tbsp",
+          "category": "Proteins",
+          "cost": 6
+        },
+        {
+          "name": "onion",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "potato",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 5
+        },
+        { "name": "lemon", "quantity": "1", "category": "Other", "cost": 3 }
+      ]
+    },
+    {
+      "name": "Greek Yogurt Parfait",
+      "cookingTime": 10,
+      "calories": 260,
+      "estimatedCost": 55,
+      "budgetTier": "medium",
+      "dietaryTags": ["vegetarian", "high-protein"],
+      "ingredients": [
+        {
+          "name": "yogurt",
+          "quantity": "1 cup",
+          "category": "Dairy",
+          "cost": 22
+        },
+        { "name": "banana", "quantity": "1", "category": "Fruits", "cost": 6 },
+        {
+          "name": "granola",
+          "quantity": "1/2 cup",
+          "category": "Grains",
+          "cost": 18
+        },
+        {
+          "name": "chia seeds",
+          "quantity": "1 tbsp",
+          "category": "Other",
+          "cost": 9
+        }
+      ]
+    },
+    {
+      "name": "Tofu Scramble Wrap",
+      "cookingTime": 20,
+      "calories": 350,
+      "estimatedCost": 50,
+      "budgetTier": "low",
+      "dietaryTags": ["vegan", "vegetarian", "high-protein"],
+      "ingredients": [
+        {
+          "name": "tofu",
+          "quantity": "120g",
+          "category": "Proteins",
+          "cost": 20
+        },
+        {
+          "name": "tortilla",
+          "quantity": "1",
+          "category": "Grains",
+          "cost": 10
+        },
+        {
+          "name": "spinach",
+          "quantity": "1 cup",
+          "category": "Vegetables",
+          "cost": 8
+        },
+        {
+          "name": "onion",
+          "quantity": "1/2",
+          "category": "Vegetables",
+          "cost": 2
+        },
+        {
+          "name": "oil",
+          "quantity": "1 tsp",
+          "category": "Spices & Condiments",
+          "cost": 2
+        }
+      ]
+    }
+  ],
+  "lunch": [
+    {
+      "name": "Dal Rice Bowl",
+      "cookingTime": 30,
+      "calories": 520,
+      "estimatedCost": 65,
+      "budgetTier": "low",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "ingredients": [
+        {
+          "name": "lentils",
+          "quantity": "1 cup",
+          "category": "Proteins",
+          "cost": 18
+        },
+        {
+          "name": "rice",
+          "quantity": "1 cup",
+          "category": "Grains",
+          "cost": 12
+        },
+        {
+          "name": "onion",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "tomato",
+          "quantity": "2",
+          "category": "Vegetables",
+          "cost": 10
+        },
+        { "name": "ghee", "quantity": "1 tsp", "category": "Dairy", "cost": 6 }
+      ]
+    },
+    {
+      "name": "Chicken Curry and Roti",
+      "cookingTime": 45,
+      "calories": 640,
+      "estimatedCost": 110,
+      "budgetTier": "medium",
+      "dietaryTags": ["non-vegetarian", "high-protein"],
+      "ingredients": [
+        {
+          "name": "chicken",
+          "quantity": "200g",
+          "category": "Proteins",
+          "cost": 55
+        },
+        { "name": "roti", "quantity": "2", "category": "Grains", "cost": 16 },
+        {
+          "name": "onion",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "tomato",
+          "quantity": "2",
+          "category": "Vegetables",
+          "cost": 10
+        },
+        {
+          "name": "spices mix",
+          "quantity": "1 tbsp",
+          "category": "Spices & Condiments",
+          "cost": 8
+        }
+      ]
+    },
+    {
+      "name": "Quinoa Veg Salad",
+      "cookingTime": 25,
+      "calories": 390,
+      "estimatedCost": 75,
+      "budgetTier": "medium",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free", "light"],
+      "ingredients": [
+        {
+          "name": "quinoa",
+          "quantity": "1 cup",
+          "category": "Grains",
+          "cost": 25
+        },
+        {
+          "name": "cucumber",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 8
+        },
+        {
+          "name": "tomato",
+          "quantity": "2",
+          "category": "Vegetables",
+          "cost": 10
+        },
+        {
+          "name": "chickpeas",
+          "quantity": "1/2 cup",
+          "category": "Proteins",
+          "cost": 14
+        },
+        {
+          "name": "olive oil",
+          "quantity": "1 tbsp",
+          "category": "Spices & Condiments",
+          "cost": 6
+        }
+      ]
+    },
+    {
+      "name": "Paneer Bhurji Rice",
+      "cookingTime": 35,
+      "calories": 560,
+      "estimatedCost": 95,
+      "budgetTier": "medium",
+      "dietaryTags": ["vegetarian", "high-protein"],
+      "ingredients": [
+        {
+          "name": "paneer",
+          "quantity": "120g",
+          "category": "Proteins",
+          "cost": 42
+        },
+        {
+          "name": "rice",
+          "quantity": "1 cup",
+          "category": "Grains",
+          "cost": 12
+        },
+        {
+          "name": "capsicum",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 9
+        },
+        {
+          "name": "onion",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "spices mix",
+          "quantity": "1 tbsp",
+          "category": "Spices & Condiments",
+          "cost": 8
+        }
+      ]
+    },
+    {
+      "name": "Masoor Soup with Bread",
+      "cookingTime": 30,
+      "calories": 360,
+      "estimatedCost": 55,
+      "budgetTier": "low",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "ingredients": [
+        {
+          "name": "masoor dal",
+          "quantity": "1 cup",
+          "category": "Proteins",
+          "cost": 18
+        },
+        {
+          "name": "bread",
+          "quantity": "2 slices",
+          "category": "Grains",
+          "cost": 10
+        },
+        {
+          "name": "carrot",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "celery",
+          "quantity": "2 stalks",
+          "category": "Vegetables",
+          "cost": 8
+        },
+        {
+          "name": "garlic",
+          "quantity": "2 cloves",
+          "category": "Spices & Condiments",
+          "cost": 3
+        }
+      ]
+    }
+  ],
+  "dinner": [
+    {
+      "name": "Veg Khichdi",
+      "cookingTime": 30,
+      "calories": 430,
+      "estimatedCost": 55,
+      "budgetTier": "low",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free", "light"],
+      "ingredients": [
+        {
+          "name": "rice",
+          "quantity": "3/4 cup",
+          "category": "Grains",
+          "cost": 9
+        },
+        {
+          "name": "moong dal",
+          "quantity": "3/4 cup",
+          "category": "Proteins",
+          "cost": 15
+        },
+        {
+          "name": "carrot",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "peas",
+          "quantity": "1/2 cup",
+          "category": "Vegetables",
+          "cost": 8
+        },
+        { "name": "ghee", "quantity": "1 tsp", "category": "Dairy", "cost": 6 }
+      ]
+    },
+    {
+      "name": "Grilled Fish with Veggies",
+      "cookingTime": 40,
+      "calories": 510,
+      "estimatedCost": 130,
+      "budgetTier": "high",
+      "dietaryTags": ["non-vegetarian", "high-protein", "light"],
+      "ingredients": [
+        {
+          "name": "fish",
+          "quantity": "180g",
+          "category": "Proteins",
+          "cost": 70
+        },
+        {
+          "name": "broccoli",
+          "quantity": "1 cup",
+          "category": "Vegetables",
+          "cost": 15
+        },
+        {
+          "name": "carrot",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "olive oil",
+          "quantity": "1 tbsp",
+          "category": "Spices & Condiments",
+          "cost": 6
+        },
+        { "name": "lemon", "quantity": "1", "category": "Other", "cost": 3 }
+      ]
+    },
+    {
+      "name": "Stir-Fry Tofu Noodles",
+      "cookingTime": 25,
+      "calories": 480,
+      "estimatedCost": 70,
+      "budgetTier": "medium",
+      "dietaryTags": ["vegetarian", "vegan", "high-protein"],
+      "ingredients": [
+        {
+          "name": "noodles",
+          "quantity": "1 pack",
+          "category": "Grains",
+          "cost": 16
+        },
+        {
+          "name": "tofu",
+          "quantity": "120g",
+          "category": "Proteins",
+          "cost": 20
+        },
+        {
+          "name": "bell pepper",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 10
+        },
+        {
+          "name": "onion",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "soy sauce",
+          "quantity": "1 tbsp",
+          "category": "Spices & Condiments",
+          "cost": 6
+        }
+      ]
+    },
+    {
+      "name": "Chole with Brown Rice",
+      "cookingTime": 35,
+      "calories": 590,
+      "estimatedCost": 80,
+      "budgetTier": "medium",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free", "high-fiber"],
+      "ingredients": [
+        {
+          "name": "chickpeas",
+          "quantity": "1 cup",
+          "category": "Proteins",
+          "cost": 18
+        },
+        {
+          "name": "brown rice",
+          "quantity": "1 cup",
+          "category": "Grains",
+          "cost": 18
+        },
+        {
+          "name": "onion",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "tomato",
+          "quantity": "2",
+          "category": "Vegetables",
+          "cost": 10
+        },
+        {
+          "name": "spices mix",
+          "quantity": "1 tbsp",
+          "category": "Spices & Condiments",
+          "cost": 8
+        }
+      ]
+    },
+    {
+      "name": "Mushroom Paneer Skillet",
+      "cookingTime": 30,
+      "calories": 470,
+      "estimatedCost": 85,
+      "budgetTier": "medium",
+      "dietaryTags": ["vegetarian", "high-protein"],
+      "ingredients": [
+        {
+          "name": "mushroom",
+          "quantity": "150g",
+          "category": "Vegetables",
+          "cost": 18
+        },
+        {
+          "name": "paneer",
+          "quantity": "100g",
+          "category": "Proteins",
+          "cost": 35
+        },
+        {
+          "name": "capsicum",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 9
+        },
+        {
+          "name": "onion",
+          "quantity": "1",
+          "category": "Vegetables",
+          "cost": 4
+        },
+        {
+          "name": "oil",
+          "quantity": "1 tbsp",
+          "category": "Spices & Condiments",
+          "cost": 4
+        }
+      ]
+    }
+  ]
+}

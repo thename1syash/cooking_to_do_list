@@ -1,0 +1,770 @@
+{
+  "milk": [
+    {
+      "name": "almond milk",
+      "dietaryTags": ["vegan", "dairy-free"],
+      "priceTier": "medium",
+      "nutrition": "low-calorie",
+      "reason": "Good for dairy-free breakfasts and smoothies.",
+      "pros": ["dairy-free", "light"],
+      "cons": ["lower protein"],
+      "taste": "sweet"
+    },
+    {
+      "name": "oat milk",
+      "dietaryTags": ["vegan", "dairy-free"],
+      "priceTier": "medium",
+      "nutrition": "balanced",
+      "reason": "Creamy and close in texture to dairy milk.",
+      "pros": ["creamy", "works in tea"],
+      "cons": ["slightly sweeter"],
+      "taste": "neutral"
+    },
+    {
+      "name": "soy milk",
+      "dietaryTags": ["vegan", "dairy-free"],
+      "priceTier": "cheap",
+      "nutrition": "high-protein",
+      "reason": "Closest nutritional match for dairy milk.",
+      "pros": ["high protein", "cheap"],
+      "cons": ["soy flavor"],
+      "taste": "neutral"
+    }
+  ],
+  "butter": [
+    {
+      "name": "olive oil",
+      "dietaryTags": ["vegan", "dairy-free"],
+      "priceTier": "cheap",
+      "nutrition": "healthy-fat",
+      "reason": "Works well for cooking and sautéing.",
+      "pros": ["heart-friendly", "cheap"],
+      "cons": ["different flavor"],
+      "taste": "savory"
+    },
+    {
+      "name": "coconut oil",
+      "dietaryTags": ["vegan", "dairy-free"],
+      "priceTier": "medium",
+      "nutrition": "healthy-fat",
+      "reason": "Suitable for baking and quick stir-fries.",
+      "pros": ["vegan", "stable at heat"],
+      "cons": ["distinct aroma"],
+      "taste": "savory"
+    },
+    {
+      "name": "avocado",
+      "dietaryTags": ["vegan", "dairy-free"],
+      "priceTier": "expensive",
+      "nutrition": "healthy-fat",
+      "reason": "Great when butter is used as a spread.",
+      "pros": ["nutrient-dense"],
+      "cons": ["not ideal for high heat"],
+      "taste": "neutral"
+    }
+  ],
+  "chicken": [
+    {
+      "name": "tofu",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "high-protein",
+      "reason": "Best plant-based replacement in curry, stir-fry, and wraps.",
+      "pros": ["cheap", "high protein"],
+      "cons": ["cooks faster than chicken"],
+      "taste": "savory"
+    },
+    {
+      "name": "mushrooms",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "medium",
+      "nutrition": "umami",
+      "reason": "Adds a meaty texture for savory dishes.",
+      "pros": ["umami", "low-calorie"],
+      "cons": ["lower protein"],
+      "taste": "savory"
+    },
+    {
+      "name": "lentils",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "high-fiber",
+      "reason": "Budget-friendly protein for bowls and stews.",
+      "pros": ["cheap", "fiber-rich"],
+      "cons": ["different texture"],
+      "taste": "savory"
+    }
+  ],
+  "fish": [
+    {
+      "name": "tofu",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "high-protein",
+      "reason": "Best if you need a lighter vegetarian option.",
+      "pros": ["cheap", "protein"],
+      "cons": ["less briny flavor"],
+      "taste": "savory"
+    },
+    {
+      "name": "paneer",
+      "dietaryTags": ["vegetarian"],
+      "priceTier": "medium",
+      "nutrition": "high-protein",
+      "reason": "Keeps a rich texture in pan-seared meals.",
+      "pros": ["filling"],
+      "cons": ["not vegan"],
+      "taste": "savory"
+    },
+    {
+      "name": "mushrooms",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "medium",
+      "nutrition": "umami",
+      "reason": "Useful when you want a meaty mouthfeel without seafood.",
+      "pros": ["quick", "umami"],
+      "cons": ["lower protein"],
+      "taste": "savory"
+    }
+  ],
+  "paneer": [
+    {
+      "name": "tofu",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "high-protein",
+      "reason": "Best dairy-free swap for most paneer recipes.",
+      "pros": ["vegan", "cheap"],
+      "cons": ["softer texture"],
+      "taste": "savory"
+    },
+    {
+      "name": "chickpeas",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "high-fiber",
+      "reason": "Great for bowls and curries when texture can change.",
+      "pros": ["budget-friendly"],
+      "cons": ["changes cooking method"],
+      "taste": "savory"
+    },
+    {
+      "name": "mushrooms",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "medium",
+      "nutrition": "umami",
+      "reason": "Adds a rich texture in stir-fries and skillet dishes.",
+      "pros": ["savory", "light"],
+      "cons": ["lower protein"],
+      "taste": "savory"
+    }
+  ],
+  "bread": [
+    {
+      "name": "gluten-free bread",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "balanced",
+      "reason": "Keeps toast and sandwiches accessible for gluten-free diets.",
+      "pros": ["gluten-free"],
+      "cons": ["more expensive"],
+      "taste": "neutral"
+    },
+    {
+      "name": "rice cakes",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "light",
+      "reason": "Good for a lighter breakfast base.",
+      "pros": ["cheap"],
+      "cons": ["less filling"],
+      "taste": "neutral"
+    },
+    {
+      "name": "tortilla",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "balanced",
+      "reason": "Works well for wraps instead of bread.",
+      "pros": ["versatile"],
+      "cons": ["not always gluten-free"],
+      "taste": "neutral"
+    }
+  ],
+  "rice": [
+    {
+      "name": "quinoa",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "high-protein",
+      "reason": "Better protein profile, good for bowls and salads.",
+      "pros": ["nutritious"],
+      "cons": ["costlier than rice"],
+      "taste": "neutral"
+    },
+    {
+      "name": "cauliflower rice",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free", "low-carb"],
+      "priceTier": "medium",
+      "nutrition": "light",
+      "reason": "Cuts carbs and keeps the dish light.",
+      "pros": ["low-carb"],
+      "cons": ["different texture"],
+      "taste": "neutral"
+    },
+    {
+      "name": "bulgur",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "high-fiber",
+      "reason": "Budget-friendly grain swap when gluten is not a concern.",
+      "pros": ["filling"],
+      "cons": ["not gluten-free"],
+      "taste": "savory"
+    }
+  ],
+  "wheat flour": [
+    {
+      "name": "rice flour",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "neutral",
+      "reason": "Useful for pancakes and coatings.",
+      "pros": ["gluten-free"],
+      "cons": ["different texture"],
+      "taste": "neutral"
+    },
+    {
+      "name": "oat flour",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "medium",
+      "nutrition": "high-fiber",
+      "reason": "Good for soft bakes and breakfast items.",
+      "pros": ["fiber-rich"],
+      "cons": ["not always gluten-free certified"],
+      "taste": "neutral"
+    },
+    {
+      "name": "almond flour",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "expensive",
+      "nutrition": "high-fat",
+      "reason": "Works in baked goods and low-carb recipes.",
+      "pros": ["gluten-free"],
+      "cons": ["expensive"],
+      "taste": "neutral"
+    }
+  ],
+  "yogurt": [
+    {
+      "name": "soy yogurt",
+      "dietaryTags": ["vegan", "dairy-free"],
+      "priceTier": "medium",
+      "nutrition": "high-protein",
+      "reason": "Closest plant-based swap for yogurt bowls.",
+      "pros": ["protein"],
+      "cons": ["flavor varies"],
+      "taste": "neutral"
+    },
+    {
+      "name": "coconut yogurt",
+      "dietaryTags": ["vegan", "dairy-free"],
+      "priceTier": "medium",
+      "nutrition": "creamy",
+      "reason": "Best if creaminess matters more than protein.",
+      "pros": ["creamy"],
+      "cons": ["lower protein"],
+      "taste": "sweet"
+    },
+    {
+      "name": "curd",
+      "dietaryTags": ["vegetarian"],
+      "priceTier": "cheap",
+      "nutrition": "balanced",
+      "reason": "Simple and familiar replacement in Indian dishes.",
+      "pros": ["cheap"],
+      "cons": ["not vegan"],
+      "taste": "neutral"
+    }
+  ],
+  "ghee": [
+    {
+      "name": "olive oil",
+      "dietaryTags": ["vegan", "dairy-free"],
+      "priceTier": "cheap",
+      "nutrition": "healthy-fat",
+      "reason": "Good for tempering and finishing dishes.",
+      "pros": ["vegan"],
+      "cons": ["different aroma"],
+      "taste": "savory"
+    },
+    {
+      "name": "coconut oil",
+      "dietaryTags": ["vegan", "dairy-free"],
+      "priceTier": "medium",
+      "nutrition": "healthy-fat",
+      "reason": "Works well in warm dishes and quick sautés.",
+      "pros": ["stable at heat"],
+      "cons": ["coconut flavor"],
+      "taste": "savory"
+    },
+    {
+      "name": "butter",
+      "dietaryTags": ["vegetarian"],
+      "priceTier": "medium",
+      "nutrition": "rich",
+      "reason": "If dairy is allowed, butter keeps flavor close to ghee.",
+      "pros": ["familiar taste"],
+      "cons": ["not vegan"],
+      "taste": "savory"
+    }
+  ],
+  "cheese": [
+    {
+      "name": "tofu",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "high-protein",
+      "reason": "Useful in savory fillings and wraps.",
+      "pros": ["vegan"],
+      "cons": ["different flavor"],
+      "taste": "savory"
+    },
+    {
+      "name": "nutritional yeast",
+      "dietaryTags": ["vegan"],
+      "priceTier": "medium",
+      "nutrition": "umami",
+      "reason": "Adds cheesy flavor without dairy.",
+      "pros": ["vegan", "savory"],
+      "cons": ["not a direct texture match"],
+      "taste": "savory"
+    },
+    {
+      "name": "paneer",
+      "dietaryTags": ["vegetarian"],
+      "priceTier": "medium",
+      "nutrition": "high-protein",
+      "reason": "A richer dairy swap for cooked dishes.",
+      "pros": ["filling"],
+      "cons": ["not vegan"],
+      "taste": "savory"
+    }
+  ],
+  "chickpeas": [
+    {
+      "name": "lentils",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "high-fiber",
+      "reason": "Similar protein profile and often cheaper.",
+      "pros": ["budget-friendly"],
+      "cons": ["softer texture"],
+      "taste": "savory"
+    },
+    {
+      "name": "tofu",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "high-protein",
+      "reason": "Good when you want a lighter plant protein.",
+      "pros": ["protein"],
+      "cons": ["different texture"],
+      "taste": "savory"
+    },
+    {
+      "name": "black beans",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "high-fiber",
+      "reason": "Useful in bowls and wraps.",
+      "pros": ["filling"],
+      "cons": ["changes flavor"],
+      "taste": "savory"
+    }
+  ],
+  "potato": [
+    {
+      "name": "sweet potato",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "fiber-rich",
+      "reason": "Adds more fiber and sweetness.",
+      "pros": ["nutritious"],
+      "cons": ["sweeter taste"],
+      "taste": "sweet"
+    },
+    {
+      "name": "pumpkin",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "light",
+      "reason": "Works in soups and curries.",
+      "pros": ["cheap"],
+      "cons": ["softer texture"],
+      "taste": "sweet"
+    },
+    {
+      "name": "cauliflower",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free", "low-carb"],
+      "priceTier": "medium",
+      "nutrition": "light",
+      "reason": "Cuts carbs and keeps texture mild.",
+      "pros": ["low-carb"],
+      "cons": ["different structure"],
+      "taste": "neutral"
+    }
+  ],
+  "onion": [
+    {
+      "name": "leek",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "aromatic",
+      "reason": "Good when you want a milder onion-like base.",
+      "pros": ["mild flavor"],
+      "cons": ["costlier"],
+      "taste": "savory"
+    },
+    {
+      "name": "shallot",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "aromatic",
+      "reason": "Useful for dressings and quick sautés.",
+      "pros": ["fragrant"],
+      "cons": ["smaller quantity needed"],
+      "taste": "savory"
+    },
+    {
+      "name": "fennel",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "aromatic",
+      "reason": "A surprising but workable aromatic in some dishes.",
+      "pros": ["fresh"],
+      "cons": ["anise flavor"],
+      "taste": "savory"
+    }
+  ],
+  "tomato": [
+    {
+      "name": "red bell pepper",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "vitamin-c",
+      "reason": "Adds color and sweetness in cooked dishes.",
+      "pros": ["fresh"],
+      "cons": ["less acidic"],
+      "taste": "sweet"
+    },
+    {
+      "name": "pumpkin puree",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "light",
+      "reason": "Works where body and color matter more than acidity.",
+      "pros": ["cheap"],
+      "cons": ["different taste"],
+      "taste": "sweet"
+    },
+    {
+      "name": "tamarind paste",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "tangy",
+      "reason": "Useful when acidity is the main role.",
+      "pros": ["tangy"],
+      "cons": ["stronger flavor"],
+      "taste": "savory"
+    }
+  ],
+  "rice flour": [
+    {
+      "name": "cornstarch",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "neutral",
+      "reason": "Helpful for coatings and thickening.",
+      "pros": ["cheap"],
+      "cons": ["not for all baking"],
+      "taste": "neutral"
+    },
+    {
+      "name": "potato starch",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "neutral",
+      "reason": "Works in crunchy coatings.",
+      "pros": ["crisp finish"],
+      "cons": ["not protein-rich"],
+      "taste": "neutral"
+    },
+    {
+      "name": "oat flour",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "medium",
+      "nutrition": "fiber-rich",
+      "reason": "Best for soft breakfast items.",
+      "pros": ["filling"],
+      "cons": ["not certified gf unless labeled"],
+      "taste": "neutral"
+    }
+  ],
+  "sugar": [
+    {
+      "name": "jaggery",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "mineral-rich",
+      "reason": "Common natural sweetener for Indian recipes.",
+      "pros": ["traditional"],
+      "cons": ["different color"],
+      "taste": "sweet"
+    },
+    {
+      "name": "honey",
+      "dietaryTags": ["vegetarian", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "sweet",
+      "reason": "Good in drinks and breakfast bowls.",
+      "pros": ["easy to use"],
+      "cons": ["not vegan"],
+      "taste": "sweet"
+    },
+    {
+      "name": "dates",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "fiber-rich",
+      "reason": "Adds sweetness and fiber to smoothies or oats.",
+      "pros": ["natural"],
+      "cons": ["changes texture"],
+      "taste": "sweet"
+    }
+  ],
+  "oil": [
+    {
+      "name": "olive oil",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "healthy-fat",
+      "reason": "Best all-purpose cooking swap.",
+      "pros": ["versatile"],
+      "cons": ["different aroma"],
+      "taste": "savory"
+    },
+    {
+      "name": "coconut oil",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "healthy-fat",
+      "reason": "Good for high-heat cooking and baking.",
+      "pros": ["heat-stable"],
+      "cons": ["coconut flavor"],
+      "taste": "savory"
+    },
+    {
+      "name": "avocado oil",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "expensive",
+      "nutrition": "healthy-fat",
+      "reason": "Premium option for neutral flavor.",
+      "pros": ["neutral flavor"],
+      "cons": ["expensive"],
+      "taste": "neutral"
+    }
+  ],
+  "pasta": [
+    {
+      "name": "rice noodles",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "light",
+      "reason": "Good gluten-free swap for pasta dishes.",
+      "pros": ["gluten-free"],
+      "cons": ["softer texture"],
+      "taste": "neutral"
+    },
+    {
+      "name": "zucchini noodles",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free", "low-carb"],
+      "priceTier": "medium",
+      "nutrition": "light",
+      "reason": "Great for low-carb meals.",
+      "pros": ["low-carb"],
+      "cons": ["less filling"],
+      "taste": "neutral"
+    },
+    {
+      "name": "whole wheat pasta",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "fiber-rich",
+      "reason": "Best if you want a budget-friendly swap.",
+      "pros": ["cheap"],
+      "cons": ["not gluten-free"],
+      "taste": "neutral"
+    }
+  ],
+  "lentils": [
+    {
+      "name": "black beans",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "high-fiber",
+      "reason": "Similar budget protein in bowls and stews.",
+      "pros": ["cheap"],
+      "cons": ["different texture"],
+      "taste": "savory"
+    },
+    {
+      "name": "tofu",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "high-protein",
+      "reason": "Useful when a firmer protein is needed.",
+      "pros": ["protein"],
+      "cons": ["needs different cooking time"],
+      "taste": "savory"
+    },
+    {
+      "name": "chickpeas",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "high-fiber",
+      "reason": "Good for curries and salads.",
+      "pros": ["filling"],
+      "cons": ["slightly different texture"],
+      "taste": "savory"
+    }
+  ],
+  "tofu": [
+    {
+      "name": "paneer",
+      "dietaryTags": ["vegetarian"],
+      "priceTier": "medium",
+      "nutrition": "high-protein",
+      "reason": "Use when dairy is allowed and you want a firmer texture.",
+      "pros": ["rich"],
+      "cons": ["not vegan"],
+      "taste": "savory"
+    },
+    {
+      "name": "tempeh",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "medium",
+      "nutrition": "high-protein",
+      "reason": "Works well in stir-fries and bowls.",
+      "pros": ["firm texture"],
+      "cons": ["less common"],
+      "taste": "savory"
+    },
+    {
+      "name": "mushrooms",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "medium",
+      "nutrition": "umami",
+      "reason": "Good if you need texture more than protein.",
+      "pros": ["savory"],
+      "cons": ["lower protein"],
+      "taste": "savory"
+    }
+  ],
+  "salt": [
+    {
+      "name": "soy sauce",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "cheap",
+      "nutrition": "salty",
+      "reason": "Useful for umami in stir-fries and noodles.",
+      "pros": ["adds flavor"],
+      "cons": ["contains soy"],
+      "taste": "savory"
+    },
+    {
+      "name": "herb blend",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "flavor",
+      "reason": "Low-sodium option for seasoning.",
+      "pros": ["less sodium"],
+      "cons": ["different taste"],
+      "taste": "savory"
+    },
+    {
+      "name": "lemon juice",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "tangy",
+      "reason": "Adds brightness when reducing salt.",
+      "pros": ["fresh"],
+      "cons": ["not a direct salt swap"],
+      "taste": "savory"
+    }
+  ],
+  "chocolate": [
+    {
+      "name": "carob powder",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "sweet",
+      "reason": "Works in desserts when you want a caffeine-free option.",
+      "pros": ["different but close"],
+      "cons": ["less intense"],
+      "taste": "sweet"
+    },
+    {
+      "name": "cocoa powder",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "rich",
+      "reason": "Best direct swap in baking and drinks.",
+      "pros": ["familiar"],
+      "cons": ["still requires sweetener"],
+      "taste": "sweet"
+    },
+    {
+      "name": "dates",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "fiber-rich",
+      "reason": "Adds sweetness in no-bake recipes.",
+      "pros": ["natural sweetener"],
+      "cons": ["changes texture"],
+      "taste": "sweet"
+    }
+  ],
+  "beef": [
+    {
+      "name": "mushrooms",
+      "dietaryTags": ["vegetarian", "vegan"],
+      "priceTier": "medium",
+      "nutrition": "umami",
+      "reason": "Best if you want a savory, hearty texture.",
+      "pros": ["meaty feel"],
+      "cons": ["lower protein"],
+      "taste": "savory"
+    },
+    {
+      "name": "lentils",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "cheap",
+      "nutrition": "high-fiber",
+      "reason": "Great in chili, bowls, and sauces.",
+      "pros": ["cheap"],
+      "cons": ["different texture"],
+      "taste": "savory"
+    },
+    {
+      "name": "jackfruit",
+      "dietaryTags": ["vegetarian", "vegan", "gluten-free"],
+      "priceTier": "medium",
+      "nutrition": "light",
+      "reason": "Works for shredded savory recipes.",
+      "pros": ["plant-based"],
+      "cons": ["very different texture"],
+      "taste": "savory"
+    }
+  ]
+}

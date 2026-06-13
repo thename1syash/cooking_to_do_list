@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple AI-assisted cooking to-do list that plans breakfast, lunch, and dinner, builds grocery lists, suggests substitutions, and checks your budget."
+    />
+    <title>Cooking To-Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Meal planning micro-app</p>
+          <h1>Cooking To-Do List</h1>
+          <p class="hero-copy">
+            Plan breakfast, lunch, and dinner in order, build a smart grocery
+            list, swap ingredients when needed, and stay inside budget with a
+            fast rule-based planner.
+          </p>
+        </div>
+        <div class="hero-badge" aria-live="polite">
+          <span class="badge-dot"></span>
+          Free deployable static app
+        </div>
+        <div class="hero-summary" aria-live="polite">
+          <div
+            id="budgetStatusBadge"
+            class="status-badge status-badge--neutral"
+          >
+            Set your meals to begin
+          </div>
+          <div id="budgetSummary" class="hero-card__summary">
+            No meals selected yet.
+          </div>
+        </div>
+      </header>
+
+      <main class="layout-grid">
+        <section class="panel controls-panel" aria-labelledby="controls-title">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">Plan settings</p>
+              <h2 id="controls-title">Daily inputs</h2>
+            </div>
+            <button class="ghost-button" id="reset-app" type="button">
+              Reset Plan
+            </button>
+          </div>
+
+          <div class="controls-grid">
+            <label class="field">
+              <span>Budget amount (₹)</span>
+              <input
+                id="budget-input"
+                type="number"
+                min="1"
+                step="1"
+                value="300"
+                inputmode="numeric"
+                aria-describedby="budget-help"
+              />
+              <small id="budget-help"
+                >Used for on-budget, close-budget, and over-budget
+                checks.</small
+              >
+            </label>
+
+            <label class="field">
+              <span>Season</span>
+              <select id="season-select" aria-label="Season filter">
+                <option value="summer">Summer</option>
+                <option value="winter">Winter</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Budget level</span>
+              <select id="budgetTierInput" aria-label="Budget tier">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+              </select>
+            </label>
+
+            <label class="field field-wide">
+              <span>Already have these ingredients</span>
+              <input
+                id="ownedItemsInput"
+                type="text"
+                list="ingredientOptions"
+                placeholder="rice, onions, milk"
+              />
+              <datalist id="ingredientOptions"></datalist>
+            </label>
+
+            <label class="field field-wide">
+              <span>Substitution lookup</span>
+              <input
+                id="subIngredientInput"
+                type="text"
+                placeholder="Search an ingredient to substitute"
+              />
+            </label>
+          </div>
+
+          <div class="action-row">
+            <button id="checkBudgetButton" class="primary-button" type="button">
+              Check Budget
+            </button>
+            <button
+              id="suggestSubButton"
+              class="secondary-button"
+              type="button"
+            >
+              Suggest Substitution
+            </button>
+            <button id="grocery-btn" class="secondary-button" type="button">
+              Generate Grocery List
+            </button>
+          </div>
+        </section>
+
+        <section class="panel wizard-panel" aria-labelledby="wizard-title">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">Step-by-step meal planning</p>
+              <h2 id="wizard-title">Breakfast → Lunch → Dinner</h2>
+            </div>
+            <div
+              class="step-counter"
+              id="step-counter"
+              aria-live="polite"
+            ></div>
+          </div>
+
+          <nav class="stepper" aria-label="Meal planning steps">
+            <button
+              class="stepper-step active"
+              type="button"
+              data-step="breakfast"
+            >
+              Breakfast
+            </button>
+            <button class="stepper-step" type="button" data-step="lunch">
+              Lunch
+            </button>
+            <button class="stepper-step" type="button" data-step="dinner">
+              Dinner
+            </button>
+          </nav>
+
+          <div class="wizard-card">
+            <div class="meal-form">
+              <div class="meal-form-top">
+                <div>
+                  <p class="panel-kicker" id="mealTypeLabel">Breakfast</p>
+                  <h3 id="mealWizardTitle">Choose a breakfast</h3>
+                </div>
+                <div class="step-actions">
+                  <button class="ghost-button" id="previous-step" type="button">
+                    Back
+                  </button>
+                  <button class="ghost-button" id="next-step" type="button">
+                    Next
+                  </button>
+                </div>
+              </div>
+
+              <div class="meal-input-grid">
+                <label class="field field-wide">
+                  <span>Meal name</span>
+                  <input
+                    id="mealNameInput"
+                    type="text"
+                    placeholder="Select a suggestion or type a custom name"
+                  />
+                </label>
+
+                <label class="field">
+                  <span>Servings</span>
+                  <input
+                    id="servingsInput"
+                    type="number"
+                    min="1"
+                    max="10"
+                    step="1"
+                    value="2"
+                    inputmode="numeric"
+                  />
+                </label>
+
+                <label class="field">
+                  <span>Cooking time</span>
+                  <select id="timeInput">
+                    <option value="15">15 minutes</option>
+                    <option value="30" selected>30 minutes</option>
+                    <option value="60">60+ minutes</option>
+                  </select>
+                </label>
+
+                <label class="field field-wide">
+                  <span>Search meals by name or ingredient</span>
+                  <input
+                    id="mealSearch"
+                    type="search"
+                    placeholder="Try oats, paneer, rice, tofu..."
+                  />
+                </label>
+              </div>
+
+              <fieldset class="preferences-fieldset">
+                <legend>Dietary preferences</legend>
+                <div
+                  id="dietaryChips"
+                  class="toggle-group"
+                  role="group"
+                  aria-label="Dietary preferences"
+                >
+                  <label
+                    ><input
+                      type="checkbox"
+                      value="vegetarian"
+                      class="dietary-toggle"
+                    />
+                    Vegetarian</label
+                  >
+                  <label
+                    ><input
+                      type="checkbox"
+                      value="vegan"
+                      class="dietary-toggle"
+                    />
+                    Vegan</label
+                  >
+                  <label
+                    ><input
+                      type="checkbox"
+                      value="non-vegetarian"
+                      class="dietary-toggle"
+                    />
+                    Non-vegetarian</label
+                  >
+                  <label
+                    ><input
+                      type="checkbox"
+                      value="gluten-free"
+                      class="dietary-toggle"
+                    />
+                    Gluten-free</label
+                  >
+                </div>
+              </fieldset>
+
+              <div class="action-row">
+                <button
+                  id="saveMealButton"
+                  class="primary-button"
+                  type="button"
+                >
+                  Add Meal
+                </button>
+                <button
+                  id="clearMealButton"
+                  class="secondary-button"
+                  type="button"
+                >
+                  Remove Meal
+                </button>
+              </div>
+
+              <p
+                class="status-message"
+                id="mealMessage"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </div>
+
+            <div>
+              <div class="subsection-heading">
+                <h3>Meal suggestions</h3>
+                <p>
+                  3-5 options filtered by preference, time, season, and budget.
+                </p>
+              </div>
+              <div
+                id="mealSuggestions"
+                class="suggestion-grid"
+                aria-live="polite"
+              ></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel summary-panel" aria-labelledby="summary-title">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">Your plan</p>
+              <h2 id="summary-title">Cooking To-Do List</h2>
+            </div>
+          </div>
+          <div id="todoList" class="stack-list"></div>
+        </section>
+
+        <section class="panel grocery-panel" aria-labelledby="grocery-title">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">Shopping list</p>
+              <h2 id="grocery-title">Grocery List</h2>
+            </div>
+          </div>
+          <div id="groceryList" class="stack-list"></div>
+        </section>
+
+        <section
+          class="panel substitution-panel"
+          aria-labelledby="substitution-title"
+        >
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">Ingredient swaps</p>
+              <h2 id="substitution-title">Substitution Suggestions</h2>
+            </div>
+          </div>
+          <div id="substitutionResult" class="stack-list"></div>
+        </section>
+
+        <section class="panel budget-panel" aria-labelledby="budget-title">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">Cost check</p>
+              <h2 id="budget-title">Budget Feasibility</h2>
+            </div>
+          </div>
+          <div id="budgetRecommendation" class="stack-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <template id="mealOptionTemplate">
+      <button type="button" class="meal-option">
+        <div class="meal-option__top">
+          <strong class="meal-option__name"></strong>
+          <span class="meal-option__cost"></span>
+        </div>
+        <p class="meal-option__meta"></p>
+        <p class="meal-option__tags"></p>
+      </button>
+    </template>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
